@@ -14,6 +14,6 @@ GpioDataRegs.GPADAT.bit.GPIO13 = 1; // LED D10
 ```
 ## Toogle
 ```c
-GpioDataRegs.GPATOGGLE.bit.GPIO12 = 1;
-GpioDataRegs.GPATOGGLE.bit.GPIO13 = 1;
+GpioDataRegs.GPATOGGLE.bit.GPIO12 = 1; // LED D9
+GpioDataRegs.GPATOGGLE.bit.GPIO13 = 1; // LED D10
 ```
